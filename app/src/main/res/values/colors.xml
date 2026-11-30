@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet mengikuti desain Figma / web ROOMA -->
+    <color name="rooma_blue">#2563EB</color>
+    <color name="rooma_blue_dark">#1D4ED8</color>
+    <color name="rooma_blue_soft">#E9EEFB</color>
+    <color name="rooma_blue_line">#D7E1FB</color>
+    <color name="rooma_logo">#1765F5</color>
+
+    <color name="rooma_navy">#1B2559</color>
+    <color name="rooma_text_soft">#5A6785</color>
+    <color name="rooma_muted">#8E99AC</color>
+
+    <color name="rooma_bg">#F5F6FC</color>
+    <color name="rooma_surface">#FFFFFF</color>
+    <color name="rooma_surface_alt">#FAFBFF</color>
+    <color name="rooma_border">#E8EBF5</color>
+    <color name="rooma_border_strong">#DDE2F0</color>
+
+    <color name="rooma_green">#16A34A</color>
+    <color name="rooma_green_soft">#E7F8EE</color>
+    <color name="rooma_amber">#E08C0B</color>
+    <color name="rooma_amber_soft">#FDF3E2</color>
+    <color name="rooma_red">#E2463F</color>
+    <color name="rooma_red_soft">#FDECEB</color>
+    <color name="rooma_gray_soft">#EEF1F7</color>
+    <color name="rooma_gray_text">#78839A</color>
+    <color name="rooma_violet">#7C5CF0</color>
+    <color name="rooma_violet_soft">#EFEAFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

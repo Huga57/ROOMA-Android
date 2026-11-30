@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ROOMA" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/rooma_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/rooma_blue_soft</item>
+        <item name="colorOnPrimaryContainer">@color/rooma_blue_dark</item>
+        <item name="colorSecondary">@color/rooma_navy</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/rooma_surface</item>
+        <item name="colorOnSurface">@color/rooma_navy</item>
+        <item name="colorSurfaceVariant">@color/rooma_surface_alt</item>
+        <item name="colorOutline">@color/rooma_border_strong</item>
+        <item name="colorError">@color/rooma_red</item>
+        <item name="android:colorBackground">@color/rooma_bg</item>
+        <item name="android:statusBarColor">@color/rooma_bg</item>
+        <item name="android:navigationBarColor">@color/rooma_surface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.ROOMA.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.ROOMA.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/rooma_blue</item>
+    </style>
+
+    <style name="Widget.ROOMA.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/rooma_surface</item>
+        <item name="strokeColor">@color/rooma_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="TextAppearance.ROOMA.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/rooma_navy</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.ROOMA.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/rooma_text_soft</item>
+    </style>
+
+    <style name="TextAppearance.ROOMA.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/rooma_muted</item>
+    </style>
+
+    <style name="Widget.ROOMA.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.ROOMA.SecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.ROOMA.InputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/rooma_blue</item>
+        <item name="hintTextColor">@color/rooma_muted</item>
+    </style>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROOMA</string>
+    <string name="app_tagline">Sistem Peminjaman &amp; Ketersediaan Ruangan</string>
+    <string name="school_name">SMK Telkom Purwokerto</string>
+
+    <!-- Login -->
+    <string name="login_title">Masuk ke akun</string>
+    <string name="login_sub">Gunakan akun sekolah Anda untuk melanjutkan.</string>
+    <string name="email">Email institusi</string>
+    <string name="password">Kata sandi</string>
+    <string name="login">Masuk</string>
+    <string name="demo_accounts">Akun demo — ketuk untuk mengisi</string>
+
+    <!-- Navigasi -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_rooms">Ruangan</string>
+    <string name="nav_bookings">Booking</string>
+    <string name="nav_academic">Akademik</string>
+    <string name="nav_users">Pengguna</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Umum -->
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="search">Cari</string>
+    <string name="logout">Keluar</string>
+    <string name="loading">Memuat…</string>
+    <string name="empty_data">Belum ada data</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+</resources>
